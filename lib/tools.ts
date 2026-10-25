@@ -1797,59 +1797,6 @@ export const TOOLS: ToolDefinition[] = [
         'To convert EST to PST when both locations follow matching seasonal rules, subtract three hours; to reverse the conversion, add three hours. For example, 9 AM EST becomes 6 AM PST, while 12 PM EST becomes 9 AM PST. Subtracting three hours from 1 AM in New York produces 10 PM on the previous date in Los Angeles. Use a reliable converter EST to PST tool to check the correct local time, avoid manual conversion errors, and send accurate calendar invitations for a meeting or working call.',
       ],
     },
-    sections: [
-      {
-        heading: 'EST vs EDT vs PST vs PDT',
-        paragraphs: [
-          'EST and PST refer to standard time, while EDT and PDT refer to daylight time during daylight saving time. These abbreviations are not interchangeable: each time zone can switch between standard and daylight labels during the year, according to local rules. Not every region associated with the Eastern or Pacific time zones observes daylight saving in the same way.',
-        ],
-        table: {
-          headers: ['Abbreviation', 'Meaning', 'UTC Offset'],
-          rows: [
-            ['EST', 'Eastern Standard Time', 'UTC-5'],
-            ['EDT', 'Eastern Daylight Time', 'UTC-4'],
-            ['PST', 'Pacific Standard Time', 'UTC-8'],
-            ['PDT', 'Pacific Daylight Time', 'UTC-7'],
-          ],
-        },
-        afterTable: [
-          'Do not rely on an abbreviation alone. The time zone converter uses the selected date and location to show the correct label. Check the PST time, including the PST time on the result and the PST time for the destination, before confirming a schedule.',
-        ],
-      },
-      {
-        heading: 'Eastern to Pacific Time Difference',
-        paragraphs: [
-          'Eastern time is usually three hours ahead of Pacific time when both locations follow matching seasonal clock changes. For example, a 2 PM meeting in New York starts at 11 AM in Los Angeles. This EST PST difference generally remains three hours when the labels change, but local daylight-saving rules can affect the actual difference.',
-          'Use this EST to PST conversion table as a quick reference for standard time:',
-        ],
-        table: {
-          headers: ['EST', 'PST'],
-          rows: [
-            ['6 AM', '3 AM'],
-            ['9 AM', '6 AM'],
-            ['12 PM', '9 AM'],
-            ['3 PM', '12 PM'],
-            ['6 PM', '3 PM'],
-            ['9 PM', '6 PM'],
-            ['11 PM', '8 PM'],
-          ],
-        },
-      },
-      {
-        heading: 'Daylight Saving and Date Changes',
-        paragraphs: [
-          'Daylight saving time moves clocks forward one hour in spring and back one hour in autumn, although transition dates and rules vary by location. During daylight saving, EDT and PDT replace Eastern Standard Time and Pacific Standard Time (EST and PST). In the United States, daylight saving time ends on November 1, 2026. Check the applicable time zone and local rules for the selected year before starting an EST PST conversion.',
-          'A date change is easy to miss. For example, subtracting three hours from 1 AM Tuesday in New York gives 10 PM Monday in Los Angeles when both locations have the expected three-hour difference. Always check the converted time, date, and day, not only the hours. During the autumn transition, a repeated or ambiguous local time may require confirmation of the correct daylight or standard time label.',
-        ],
-      },
-      {
-        heading: 'Using the 24-Hour Chart',
-        paragraphs: [
-          'The 24-hour chart shows each conversion for your selected day. Read across the chart to compare Eastern and Pacific local time, identify the EST PST overlap in working hours, and choose a suitable time for each location pair.',
-          'As a general example, 12 PM to 5 PM EST corresponds to 9 AM to 2 PM PST. This is a practical scheduling window, not a rule for every team. Check each location’s working hours, holidays, daylight saving rules, and the recipient’s date for the selected year. Use the converter on this page to confirm the result before sending a meeting invite.',
-        ],
-      },
-    ],
   },
   {
     slug: 'analogue-clock',
